@@ -27,3 +27,21 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+
+## When to use each
+1.When you would choose a Jupyter notebook over a script
+- When exploring data step by step.
+- When testing ideas quickly.
+- When showing results with explanations and visuals.
+
+
+2.When you would choose a script over a notebook
+- When running code automatically.
+- When using code in production.
+- When you need clean and structured files.
+
+
+This project includes:
+- A Jupyter notebook example
+- A Python script example
